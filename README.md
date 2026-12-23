@@ -5,13 +5,19 @@ edit levels together in real time, chat in-game, see who's selecting what, check
 
 > note: this is a side-loaded mod, not on the geode index yet. grab the latest `.geode` from the [releases](../../releases) page.
 
+## supported platforms
+- **windows** (geode `6.1.0`, gd `2.2091`)
+- **android** (geode `6.1.0`, gd `2.2091`) — same `.geode` build in releases
+- **server:** linux (`editor-live-linux-amd64`), windows (`editor-live-windows-amd64.exe`), or pterodactyl
+
 ## what's in it
 - real-time object sync (create, move, rotate, scale, flip, delete, popups, triggers)
+- paced large-level uploads (up to `350,000` objects, tested with ORBIT by MindCap)
 - level metadata sync (song, bg/ground colors, settings)
-- multi-level server hub with argon auth,
+- multi-level server hub with argon auth + inline room details view
 - live player selections, playtest ghosts, and optional globed playtest sync (need testing)
-- room chat, player icons, roles (server admin / room owner / editor / viewer)
-- per-room audit log + upload existing local levels + save any room back to local
+- room chat, player icons, role-colored pusab names (server admin / room owner / editor / viewer)
+- per-room audit log with object/edit button icons + save any room back to local
 
 ## installing the mod
 1. make sure you're on **geometry dash 2.2091** with **geode 6.1.0** (may chnage in future).

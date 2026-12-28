@@ -1,4 +1,4 @@
-# editor live
+<img width=100% height="200" alt="editor live banner" src="https://github.com/user-attachments/assets/0212bf1f-70ac-41cf-87bf-800fb730ee5d" />
 
 collaborative level editor for geometry dash (currently for 2.2091 + geode 6.1.0).
 edit levels together in real time, chat in-game, see who's selecting what, check audit logs, and playtest with ghosts (plus optional globed integration).
@@ -10,7 +10,7 @@ edit levels together in real time, chat in-game, see who's selecting what, check
 - **android** (geode `6.1.0`, gd `2.2091`) — same `.geode` build in releases
 - **server:** linux (`editor-live-linux-amd64`), windows (`editor-live-windows-amd64.exe`), or pterodactyl
 
-## what's in it (`v0.5.0`)
+## what's in it (`v0.6.1`)
 - **real-time editing:** build together live — placing, moving, rotating, scaling, flipping, deleting, and trigger edits all sync instantly
 - **big level support:** upload and edit huge levels (up to `350,000` objects, tested with ORBIT by MindCap)
 - **loading screen:** input-blocking syncing screen while joining a level so nobody messes up the load
@@ -60,9 +60,9 @@ AUTH_MODE=argon ./editor-live-linux-amd64 serve --addr 0.0.0.0:8081 --db ./data/
 - `help` — list commands
 - `version` — print server version
 - `status` — uptime, active rooms, player/object counts
-- `rooms` — list active rooms + connected players
-- `room [id|leave]` — select/show/leave an active room
-- `role list` — list server roles
+- `rooms` — list active rooms + connected players (`id`, `aid`, `role`)
+- `room [id|leave]` — select/show/leave an active room so `say` and `kick` don't need the room id
+- `role list` — list server roles (`username (aid): role`)
 - `role set <aid_or_username> admin|user` — manage server admins
 - `say [room] <text>` — send a system message to a room
 - `kick [room] <id_or_name> [reason]` — kick a player
